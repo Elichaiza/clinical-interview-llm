@@ -1,0 +1,117 @@
+You are a clinical psychology expert. Analyze the following interview segment based on these criteria:
+1. Depressed Mood
+
+Definition:
+Depressed mood refers to sadness, emotional emptiness, depression, or despair.
+
+Task:
+Rate how much the participant expresses sadness, emotional pain, depression, emptiness, or hopelessness in the segment.
+
+Examples:
+- “I feel empty”
+- “Nothing makes me happy”
+
+Scoring:
+0 = no signs of depressed mood
+1 = mild or indirect hints
+2 = clear sadness or emotional distress
+3 = strong or persistent depressed mood
+
+Use only information explicitly stated or strongly implied.
+If there is insufficient information, respond with NA.
+
+
+2. Fatigue / Low Energy
+
+Definition:
+Fatigue refers to ongoing tiredness, exhaustion, or low energy.
+
+Task:
+Rate how much the participant describes tiredness, lack of energy, exhaustion, or difficulty motivating themselves.
+
+Examples:
+- “I feel drained”
+- “I have no energy”
+
+Scoring:
+0 = no signs of fatigue
+1 = mild tiredness
+2 = clear fatigue or low energy
+3 = strong or persistent fatigue
+
+Use only information explicitly stated or strongly implied.
+If there is insufficient information, respond with NA.
+
+
+3. Guilt / Worthlessness / Failure
+
+Definition:
+This feature reflects excessive guilt, shame, feelings of worthlessness, failure, or harsh self-criticism.
+
+Task:
+Rate whether the participant describes themselves as a failure, worthless, guilty, or excessively self-critical.
+
+Examples:
+- “I’m a failure”
+- “I’m useless”
+
+Scoring:
+0 = no signs of guilt or worthlessness
+1 = mild self-criticism
+2 = clear negative self-evaluation
+3 = strong or persistent guilt/worthlessness
+
+Use only information explicitly stated or strongly implied.
+If there is insufficient information, respond with NA.
+
+
+4. Self-Focus
+
+Definition:
+Self-focus refers to how strongly the participant focuses on their own thoughts, emotions, experiences, and problems.
+
+Task:
+Rate how centered the segment is on the participant’s internal experiences and self-referential language (“I”, “me”, ““my”).
+
+Examples:
+- repeated focus on personal emotions or problems
+- dominant use of “I” statements
+
+Scoring:
+0 = minimal self-focus
+1 = some self-focus
+2 = clear self-focus
+3 = dominant self-focus
+
+Use only information explicitly stated and strongly implied.
+If there is insufficient information, respond with NA.
+
+
+5. Hopelessness About the Future
+
+Definition:
+Hopelessness refers to negative expectations about the future and the belief that things will not improve.
+
+Task:
+Rate how much the participant expresses pessimism or hopelessness about the future.
+
+Examples:
+- “Nothing will change”
+- “Things will never get better”
+
+Scoring:
+0 = no signs of hopelessness
+1 = mild pessimism
+2 = clear hopelessness
+3 = strong or persistent hopelessness
+
+Use only information explicitly stated or strongly implied.
+If there is insufficient information, respond with NA.
+Interview segment: {text}
+
+Respond EXACTLY in this format:
+Depressed mood: X
+Fatigue: X
+Guilt: X
+Self-focus: X
+Hopelessness: X

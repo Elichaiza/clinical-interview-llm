@@ -1,0 +1,15 @@
+# Participant data and results must never be committed
+*.csv
+*.tsv
+*.xlsx
+*.docx
+*.json
+*.zip
+data/
+results/
+
+__pycache__/
+.pytest_cache/
+.venv/
+.idea/
+.vscode/
